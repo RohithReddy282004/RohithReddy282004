@@ -1,3 +1,5 @@
+<p align="center"><img src="cover.jpg" width="100%" alt="cover"/></p>
+
 <p align="center"><img src="rohith.jpg" width="160" style="border-radius:50%" alt="Rohith Reddy Munagala"/></p>
 
 <h1 align="center">Hi, I'm Rohith Reddy Munagala 👋</h1>
@@ -8,7 +10,7 @@
 <p align="center">
   <a href="https://RohithReddy282004.github.io"><img src="https://img.shields.io/badge/Portfolio-Website-0EA5A4?logo=googlechrome&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/rohith-reddy-26589622b"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white"></a>
-  <a href="mailto:rohithreddymunagala@my.unt.edu"><img src="https://img.shields.io/badge/Email-UNT-00853E?logo=gmail&logoColor=white"></a>
+  <a href="mailto:m.rohithreddy2804@gmail.com"><img src="https://img.shields.io/badge/Email-Gmail-EA4335?logo=gmail&logoColor=white"></a>
   <a href="Rohith_Munagala_Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-red?logo=adobeacrobatreader&logoColor=white"></a>
 </p>
 
