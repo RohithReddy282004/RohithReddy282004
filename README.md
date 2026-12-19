@@ -1,4 +1,8 @@
+<p align="center"><img src="rohith.jpg" width="160" style="border-radius:50%" alt="Rohith Reddy Munagala"/></p>
+
 <h1 align="center">Hi, I'm Rohith Reddy Munagala 👋</h1>
+
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1000&color=0EA5A4&center=true&vCenter=true&width=640&lines=Business+Analyst+%7C+Data+Analyst;Forecasting+%C2%B7+KPI+Dashboards+%C2%B7+Requirements;SQL+%C2%B7+Python+%C2%B7+R+%C2%B7+Tableau+%C2%B7+Power+BI" alt="typing"/></p>
 <h3 align="center">Business Analyst · Data Analyst · MS Business Analytics @ University of North Texas</h3>
 
 <p align="center">
@@ -12,6 +16,12 @@ I turn messy business data into decisions people can act on. I've analyzed retai
 
 - 🎯 Open to **Business Analyst, Data Analyst, Supply Chain & Operations Analyst** roles
 - 📍 Denton, Texas · open to relocation and remote
+
+## ⭐ Featured
+
+| 📄 Resume | 🚢 Capstone report | 📦 BA deliverable | 📜 Certificates |
+| :---: | :---: | :---: | :---: |
+| [Rohith_Munagala_Resume.pdf](Rohith_Munagala_Resume.pdf) | [Port congestion forecast](https://github.com/RohithReddy282004/port-congestion-forecasting/blob/main/docs/final_report.pdf) | [HatchTrack feasibility](https://github.com/RohithReddy282004/hatchtrack-systems-analysis/blob/main/docs/hatchtrack_system_request_feasibility.pdf) | [DataCamp · Coursera](https://github.com/RohithReddy282004/certifications) |
 
 ## 🚀 Featured projects
 
